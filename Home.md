@@ -1,7 +1,7 @@
 # Group11
-## Members:
-### Daniel van Wyk
-### Fera DiVinci 
+### Members:
+* Daniel van Wyk
+* Fera DiVinci 
 
 ## Group meeting reports
 1. [First Meeting Iteration](https://github.com/Fera1971/group11/blob/main/Project%20Documents/Group%20Meeting%20Report%20Iteration%201.docx)
