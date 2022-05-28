@@ -1,4 +1,4 @@
-# Group11
+# Group 11
 ### Members:
 * Daniel van Wyk
 * Fera DiVinci 
